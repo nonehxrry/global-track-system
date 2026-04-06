@@ -11,7 +11,7 @@ function App() {
 
   const fetchData = async () => {
     try {
-      const res = await axios.get('http://localhost:5000/api/products');
+      const res = await axios.get('https://global-track-system.onrender.com/api/products');
       setProducts(res.data);
     } catch (e) { console.error(e); }
   };
@@ -20,7 +20,7 @@ function App() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    await axios.post('http://localhost:5000/api/products', form);
+    await axios.post('https://global-track-system.onrender.com/api/products', form);
     fetchData();
     e.target.reset();
   };
